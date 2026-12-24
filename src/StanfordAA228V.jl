@@ -15,6 +15,7 @@ using SignalTemporalLogic
 using AbstractPlutoDingetjes
 using Markdown
 using Base64
+import CRC32c
 using BSON
 using GridInterpolations
 using LazySets
